@@ -16,10 +16,40 @@ TODO
 ### Wrapping a GDAL function
 Here is an example workflow that covers the highlights:
 
-1. Find the declaration of function you want in the appropriate GDAL header file (for example: ```gdal_alg.h```).  Add this declaration to the appropriate declaration file in rasterio (for example: ```_gdal.pxd```) to the existing section that includes other declarations from that header file, or preceded by ```cdef extern from "<name of header file>":``` otherwise.
-2. Add declarations and wrappings of any required data structures (TODO).
-3. Create a Cython bridge function in the appropriate rasterio Cython file (for example: ```_features.pyx```).  This function will typically take Python or NumPy objects as input, and transform them into the appropriate data structures to pass into the GDAL function.  This function will also need to handle transformation of the outputs into the proper representation to return to the calling Python code.  This module will need to ```cimport``` the module above with the declarations.
-4. Create wrapping python function, if necessary.  (TODO: better describe recommended division of labor between python and cython functions).
+* Find the declaration of function you want in the appropriate GDAL header file (for example: ```gdal_alg.h```).  Add this declaration to the appropriate declaration file in rasterio (for example: ```_gdal.pxd```) to the existing section that includes other declarations from that header file, or preceded by ```cdef extern from "<name of header file>":``` otherwise.
+
+> In ```gdal_alg.h```:
+```
+CPLErr 	GDALPolygonize(
+    GDALRasterBandH hSrcBand, 
+    GDALRasterBandH hMaskBand, 
+    OGRLayerH hOutLayer, 
+    int iPixValField, 
+    char **papszOptions, 
+    GDALProgressFunc pfnProgress, 
+    void *pProgressArg
+)
+```
+
+> In ```_gdal.pxd```:
+```
+cdef extern from "gdal_alg.h":
+    int GDALPolygonize(
+        void *src_band, 
+        void *mask_band, 
+        void *layer, 
+        int fidx, 
+        char **options, 
+        void *progress_func, 
+        void *progress_data
+)
+```
+
+* Add declarations and wrappings of any required data structures, or simply use their native data types.  For example, in the case above GDAL types are represented as their native data types (e.g., ```int```).
+
+* Create a Cython bridge function in the appropriate rasterio Cython file (for example: ```_features.pyx```).  This function will typically take Python or NumPy objects as input, and transform them into the appropriate data structures to pass into the GDAL function.  This function will also need to handle transformation of the outputs into the proper representation to return to the calling Python code.  This module will need to ```cimport``` the module above with the declarations.
+
+* Create wrapping python function, if necessary.  (TODO: better describe recommended division of labor between python and cython functions).
 
 ### Naming conventions:
 TODO: file names (```*.pxd```, ```*.pyx```, ```*.py```) and function names (```_foo()``` in ```*.pyx```, ```foo()``` in ```*.py```)
