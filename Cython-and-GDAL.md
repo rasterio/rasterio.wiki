@@ -7,6 +7,17 @@ GDAL functions are typically made available in rasterio using the following comp
 * Cython bridge function that wraps the GDAL function and associated data structures, and may include additional operations to be compiled to C code using Cython (for example: ```_features.pyx```).
 * Python function that calls above bridge function, providing additional utility operations and data validation as necessary (for example: ```features.py```).
 
+### GDAL data types
+```enum```s need to be wrapped for use in cython.
+
+In ```_gdal.pxd```:
+```
+ctypedef enum GDALDataType:
+    GDT_Unknown
+    GDT_Byte
+    GDT_UInt16
+```
+
 ### GDAL data structures
 TODO
 
