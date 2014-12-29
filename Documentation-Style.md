@@ -1,7 +1,7 @@
 ## Docstrings
-We are migrating to ```numpy``` style docstring format.  Please review the [guide](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#docstring-standard).
+We are migrating to ```numpy``` style docstring format.  Please review the [guide](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt#docstring-standard).  See [```warp.py```](https://github.com/mapbox/rasterio/blob/master/rasterio/warp.py) for an example of this docstring style.
 
-In particular, please make sure that all input parameters are adequately documented within Python files.  
+Please make sure that all input parameters are adequately documented within Python files.  
 
 Docstrings within Cython files can be more brief, and oriented more toward rasterio developers. 
 
