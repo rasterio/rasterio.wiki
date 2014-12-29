@@ -1,6 +1,6 @@
 Rasterio reads and writes geospatial raster datasets, using GDAL and NumPy.
 
-This wiki contains additional material of interest to rasterio developers (WORK IN PROGRESS).
+This wiki contains additional material of interest to rasterio developers.
 * [Development guide](https://github.com/mapbox/rasterio/wiki/Development-Guide)
 * [Guidance on exposing GDAL functionality in rasterio](https://github.com/mapbox/rasterio/wiki/Exposing-GDAL-Functionality)
 * [Guide to developing rasterio functionality using Cython and GDAL](https://github.com/mapbox/rasterio/wiki/Cython-and-GDAL)
