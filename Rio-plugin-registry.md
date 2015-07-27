@@ -1,8 +1,7 @@
-Rasterio's CLI command ``rio`` is now (since version 0.23) pluggable. As explained in https://github.com/mapbox/rasterio/blob/master/rasterio/rio/main.py#L8-L19, subcommands are found by looking for entry points in the setuptools group named "rasterio.rio_commands". Rasterio's own setup.py script registers 12 entry points: https://github.com/mapbox/rasterio/blob/master/setup.py#L207-L219. Other external projects may register entry points in the same way and Rasterio will load them, effectively adding to the ``rio`` toolbox.
-
-See https://github.com/sgillies/rio-plugin-example for a basic subcommand recipe.
+Rasterio's CLI command ``rio`` supports plugins for adding subcommands.  See the [docs](https://github.com/mapbox/rasterio/blob/master/docs/cli.rst#rio-plugins) for more information.
 
 ## List of plugins
 
-* [rio-metasay](https://github.com/sgillies/rio-plugin-example): a funny/dumb example.
+* [rio-plugin-example](https://github.com/sgillies/rio-plugin-example): basic subcommand recipe.
 * [rio-mbtiles](https://github.com/mapbox/rio-mbtiles): exports a raster dataset to the MBTiles (version 1.1) format. 
+* [rio-eval-calc](https://github.com/geowurster/rio-eval-calc): alternative ```rio calc``` implementation.
