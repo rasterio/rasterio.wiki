@@ -2,6 +2,7 @@ This page is for OS X developers who want to try rasterio with the latest and gr
 
 ## Clone, compile and install to alternate prefix
 ```
+git clone https://github.com/OSGeo/gdal.git
 prefix="/myprefix/local"
 mkdir -p $prefix
 
