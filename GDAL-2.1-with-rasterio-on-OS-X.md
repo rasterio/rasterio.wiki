@@ -16,7 +16,7 @@ make install
 
 ## Build rasterio
 
-In you've got an existing rasterio build, you'll need to wipe it
+If you've got an existing rasterio build, you'll need to wipe it (or clone another copy of the repo)
 
     python setup.py clean --all
 
