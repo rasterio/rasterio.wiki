@@ -20,7 +20,7 @@ If you've got an existing rasterio build, you'll need to wipe it (or clone anoth
 
     python setup.py clean --all
 
-Then put your prefix bin on the path. This *should* be sufficient for the rasterio setup.py script to pibk up the appropriate include and lib dirs
+Then put your prefix bin on the path. This *should* be sufficient for the rasterio setup.py script to pick up the appropriate include and lib dirs
      
     export PATH=/myprefix/local/bin/:$PATH
     pip install -e .
