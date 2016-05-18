@@ -1,8 +1,32 @@
-About the sprint in general: https://us.pycon.org/2016/community/sprints/.
+Mapbox is bringing mapping to the PyCon community sprints, June 2-4 in Portland, OR.
 
-# Rasterio
+It's free! No conference pass is required to participate. Newcomers are welcome. Familiarity with Python and/or GIS and mapping concepts will be helpful. If you're attending the conference or are in Portland and interested in working on Python GIS and mapping projects, come spend an afternoon or three and help us build the nice GIS tools our community deserves.
 
-## Issues
+The Rasterio project (see below) is our main focus, but we may also work on its dependencies and complementary  projects.
+
+Home page for the community sprints: https://us.pycon.org/2016/community/sprints/.
+
+We have an issue to track attendance and topics for the sprint at https://github.com/mapbox/rasterio/issues/659.
+
+If you have any questions, don't hesitate to inquire there or email me directly: sean.gillies@gmail.com.
+
+Between now and June 2 I'm reading https://us.pycon.org/2016/community/sprints/sprintprep/ and planning to make this a fun and productive sprint.
+
+There will be lunch, snacks, Mapbox swag for participants (while supplies last), and dinner and sight-seeing (I hope!) after hours.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Lena_River_Delta_-_Landsat_2000.jpg/768px-Lena_River_Delta_-_Landsat_2000.jpg)
+
+# Projects
+
+## Rasterio
+
+Rasterio reads and writes geospatial raster datasets. It's designed to integrate with SciPy projects using ndarrays and with other open source GIS projects using formats like GeoJSON and GeoTIFF.
+
+Resolving the issues that stand between us and a Rasterio 1.0 release is our main objective.
+
+Notes on how to get started with Rasterio are here: https://github.com/mapbox/rasterio/blob/master/CONTRIBUTING.rst. 
+
+### Open Issues
 
 https://github.com/mapbox/rasterio/issues
 
@@ -11,6 +35,3 @@ We're trying to gauge the level of effort for issues that we might try to close 
 - Beginner: https://github.com/mapbox/rasterio/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner
 - Intermediate: https://github.com/mapbox/rasterio/issues?q=is%3Aopen+is%3Aissue+label%3Aintermediate
 - Advanced: https://github.com/mapbox/rasterio/issues?q=is%3Aopen+is%3Aissue+label%3Aadvanced
-
-
-
