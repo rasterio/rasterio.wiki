@@ -1,4 +1,5 @@
-Rasterio's CLI command ``rio`` supports plugins for adding subcommands.  See the [docs](https://github.com/mapbox/rasterio/blob/master/docs/cli.rst#rio-plugins) for more information.
+Rasterio's CLI command ``rio`` supports plugins for adding subcommands.  See ``rasterio/rio/main.py`` and
+the [CLI docs](https://github.com/mapbox/rasterio/blob/master/docs/cli.rst#rio-plugins) for more information.
 
 ## List of plugins
 
