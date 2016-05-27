@@ -35,3 +35,10 @@ We're trying to gauge the level of effort for issues that we might try to close 
 - Beginner: https://github.com/mapbox/rasterio/issues?q=is%3Aopen+is%3Aissue+label%3Abeginner
 - Intermediate: https://github.com/mapbox/rasterio/issues?q=is%3Aopen+is%3Aissue+label%3Aintermediate
 - Advanced: https://github.com/mapbox/rasterio/issues?q=is%3Aopen+is%3Aissue+label%3Aadvanced
+
+### Documentation
+
+Rasterio's documentation source lives in `docs/` and is published at https://mapbox.github.io/rasterio/.
+Improving the documentation will be a major task for the sprint.
+
+See https://github.com/mapbox/rasterio/issues/592 for the publication process.
