@@ -41,4 +41,13 @@ We're trying to gauge the level of effort for issues that we might try to close 
 Rasterio's documentation source lives in `docs/` and is published at https://mapbox.github.io/rasterio/.
 Improving the documentation will be a major task for the sprint.
 
-See https://github.com/mapbox/rasterio/issues/592 for the publication process.
+See https://github.com/mapbox/rasterio/issues/592 for the publication process. Briefly:
+
+```bash
+(venv)$ pip install -e .[docs,s3,test]
+(venv)$ cd docs
+(venv)$ make html
+(venv)$ python -m SimpleHTTPServer  # to test
+(venv)$ ghp-import _build/html -m "New docs"
+(venv)$ git push origin gh-pages
+```
