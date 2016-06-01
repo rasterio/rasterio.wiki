@@ -16,9 +16,7 @@ There will be lunch, snacks, Mapbox swag for participants (while supplies last),
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Lena_River_Delta_-_Landsat_2000.jpg/768px-Lena_River_Delta_-_Landsat_2000.jpg)
 
-# Projects
-
-## Rasterio
+# Rasterio
 
 Rasterio reads and writes geospatial raster datasets. It's designed to integrate with SciPy projects using ndarrays and with other open source GIS projects using formats like GeoJSON and GeoTIFF.
 
@@ -26,7 +24,13 @@ Resolving the issues that stand between us and a Rasterio 1.0 release is our mai
 
 Notes on how to get started with Rasterio are here: https://github.com/mapbox/rasterio/blob/master/CONTRIBUTING.rst. 
 
-### Open Issues
+## NOTE WELL: Rasterio is an extension module
+
+Rasterio has extension modules written in C (and Cython). You will need a C compiler and some experience in building extension modules to make code contributions to Rasterio.
+
+Attendees of the sprint have experience building Rasterio on Linux and OS X and will share that with newcomers that have not yet built Rasterio from source. Unfortunately we do not (correct this page if untrue!) have enough Windows experience to onboard any Windows sprinters this week.
+
+## Open Issues
 
 https://github.com/mapbox/rasterio/issues
 
