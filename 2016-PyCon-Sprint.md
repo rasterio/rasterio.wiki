@@ -8,6 +8,8 @@ Home page for the community sprints: https://us.pycon.org/2016/community/sprints
 
 We have an issue to track attendance and topics for the sprint at https://github.com/mapbox/rasterio/issues/659.
 
+We're going to use a Slack channel to coordinate. See https://github.com/mapbox/rasterio/issues/734 for how to sign up.
+
 If you have any questions, don't hesitate to inquire there or email me directly: sean.gillies@gmail.com.
 
 Between now and June 2 I'm reading https://us.pycon.org/2016/community/sprints/sprintprep/ and planning to make this a fun and productive sprint.
