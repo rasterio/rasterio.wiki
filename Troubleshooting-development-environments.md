@@ -1,4 +1,4 @@
-**First**, read [CONTRIBUTING](https://github.com/mapbox/rasterio/blob/master/CONTRIBUTING.rst)
+**First**, read [CONTRIBUTING](https://github.com/mapbox/rasterio/blob/master/CONTRIBUTING.rst#development-environment)
 
 
 Still having trouble? Well we should probably identify the problem and add it to the docs. However, this wiki page has some useful tricks and tips. Think of it as a staging area for the official docs...
