@@ -34,9 +34,15 @@ to your bash profile so that pip only installs in a venv.
 
 ## GDAL version
 
-GDAL from homebrew should be fine if you want 1.11.3
+GDAL from homebrew may be fine if you want 1.11.3
 
-GDAL from 2.1 source is fine if you want to install your own (see this wiki for instructions)
+```
+brew install gdal
+```
+
+GDAL [2.1 from source](https://github.com/mapbox/rasterio/wiki/GDAL-2.1-with-rasterio-on-OS-X) is fine if you want to install your own.
+
+KyngChaos builds work well for some people.
 
 I've also got an experimental gdal 2.1 formula for homebrew which can be installed alongside the official 1.11 release
 
