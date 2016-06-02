@@ -30,7 +30,7 @@ Notes on how to get started with Rasterio are here: https://github.com/mapbox/ra
 
 Rasterio has extension modules written in C (and Cython). You will need a C compiler and some experience in building extension modules to make code contributions to Rasterio.
 
-Attendees of the sprint have experience building Rasterio on Linux and OS X and will share that with newcomers that have not yet built Rasterio from source. Unfortunately we do not (correct this page if untrue!) have enough Windows experience to onboard any Windows sprinters this week.
+Attendees of the sprint have experience building Rasterio on Linux and OS X and will share that with newcomers that have not yet built Rasterio from source.  We have limited support to help onboard Windows users during the sprint (contact Brendan Ward: bcward@consbio.org for assistance - but not with *conda).
 
 ## Open Issues
 
