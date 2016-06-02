@@ -1,6 +1,6 @@
-## Sprint Location: By the Windows, Outside Portland Ballroom 255
+## Sprint Location: Outside Portland Ballroom 255
 
-On the left side of the room, 2nd table from the back
+Round table by the windows in the hallway.
 
 Mapbox is bringing mapping to the PyCon community sprints, June 2-4 in Portland, OR.
 
