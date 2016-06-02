@@ -1,3 +1,7 @@
+## Sprint Location: Portland Ballroom 253
+
+On the left side of the room, 2nd table from the back
+
 Mapbox is bringing mapping to the PyCon community sprints, June 2-4 in Portland, OR.
 
 It's free! No conference pass is required to participate. Newcomers are welcome. Familiarity with Python and/or GIS and mapping concepts will be helpful. If you're attending the conference or are in Portland and interested in working on Python GIS and mapping projects, come spend an afternoon or three and help us build the nice GIS tools our community deserves.
