@@ -1,4 +1,4 @@
-## Sprint Location: Portland Ballroom 253
+## Sprint Location: By the Windows, Outside Portland Ballroom 255
 
 On the left side of the room, 2nd table from the back
 
