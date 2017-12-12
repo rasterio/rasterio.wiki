@@ -7,3 +7,4 @@ the [CLI docs](https://github.com/mapbox/rasterio/blob/master/docs/cli.rst#rio-p
 * [rio-mbtiles](https://github.com/mapbox/rio-mbtiles): exports a raster dataset to the MBTiles (version 1.1) format. 
 * [rio-eval-calc](https://github.com/geowurster/rio-eval-calc): alternative ```rio calc``` implementation.
 * [rio-zonalstats](https://github.com/perrygeo/python-rasterstats/blob/master/docs/cli.rst): summary statistics of raster datasets based on GeoJSON features
+* [rio-ds-mask](https://github.com/geowurster/rio-ds-mask): extract a raster's dataset-level mask and write to a new file.
