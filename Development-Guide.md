@@ -21,7 +21,7 @@ Roles
 
 Members of the https://github.com/orgs/mapbox/teams/foss4g-guest team can write
 to the mapbox/rasterio repo and merge pull requests. We'll expand the team as
-we go.
+we go...
 
 Sean Gillies will serve as release manager: duties of which are editing 
 CHANGES.txt, uploading distributions to PyPI, and writing announcements.
