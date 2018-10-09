@@ -7,6 +7,7 @@ the [CLI docs](https://github.com/mapbox/rasterio/blob/master/docs/cli.rst#rio-p
 * [rio-alpha](https://github.com/mapbox/rio-alpha): Add alpha band to imagery based on nodata values
 * [rio-block-features](https://github.com/mapbox/rio-block-features): geojson features from raster's internal tile blocks
 * [rio-cloudmask](https://github.com/mapbox/rio-cloudmask): Rasterio plugin for identifying clouds in multi-spectral satellite imagery
+* [rio-cogeo](https://github.com/mapbox/rio-cogeo): Cloud Optimized GeoTIFF (COG) creation plugin for rasterio
 * [rio-color](https://github.com/mapbox/rio-color): Color correction plugin for rasterio
 * [rio-ds-mask](https://github.com/geowurster/rio-ds-mask): extract a raster's dataset-level mask and write to a new file.
 * [rio-eval-calc](https://github.com/geowurster/rio-eval-calc): alternative ```rio calc``` implementation.
