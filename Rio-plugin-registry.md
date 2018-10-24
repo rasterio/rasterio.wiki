@@ -19,7 +19,6 @@ the [CLI docs](https://github.com/mapbox/rasterio/blob/master/docs/cli.rst#rio-p
 * [rio-mucho](https://github.com/mapbox/rio-mucho): Parallel processing wrapper for rasterio
 * [rio-pansharpen](https://github.com/mapbox/rio-pansharpen): pansharpening landsat scenes
 * [rio-polyencode](https://github.com/mapbox/rio-polyencode): Encode time-series data into a single polynomial raster
-* [rio-random](https://github.com/mapbox/rio-random): generate random rasters
 * [rio-rgbify](https://github.com/mapbox/rio-rgbify): Encoded arbitrary bit depth rasters in psuedo base-256
 * [rio-tiler](https://github.com/mapbox/rio-tiler): Get mercator tile from landsat, sentinel or other AWS hosted raster
 * [rio-toa](https://github.com/mapbox/rio-toa): Top Of Atmosphere (TOA) calculations for Landsat 8
